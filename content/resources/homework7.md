@@ -5,8 +5,6 @@ description: 'Homework assignment with questions: Some algebra used to study ?-v
 file: /courses/8-325-relativistic-quantum-field-theory-iii-spring-2007/0836842e8128f3c44915edaa95c65bcb_homework7.pdf
 file_size: 39127
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

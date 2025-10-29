@@ -43,7 +43,6 @@
     "website": "8-325-relativistic-quantum-field-theory-iii-spring-2007"
   },
   "course_title": "Relativistic Quantum Field Theory III",
-  "hide_download": true,
   "course_description": "This course is the third and last term of the quantum field theory sequence. Its aim is the proper theoretical discussion of the physics of the standard model. Topics include: quantum chromodynamics; the Higgs phenomenon and a description of the standard model; deep-inelastic scattering and structure functions; basics of lattice gauge theory; operator products and effective theories; detailed structure of the standard model; spontaneously broken gauge theory and its quantization; instantons and theta-vacua; topological defects; introduction to supersymmetry.\n",
   "department_numbers": [
     "8"
@@ -54,7 +53,6 @@
     "content": "f59929da-5c96-ff72-c6f5-846b8e8a24db",
     "website": "8-325-relativistic-quantum-field-theory-iii-spring-2007"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets"
   ],

@@ -7,8 +7,6 @@ description: 'Homework assignment with questions: Peskin & Schroeder 20.1 (Spont
 file: /courses/8-325-relativistic-quantum-field-theory-iii-spring-2007/7d195f3b0b11337fcd3e60be038050d1_homework4.pdf
 file_size: 42713
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

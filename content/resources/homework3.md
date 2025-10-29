@@ -5,8 +5,6 @@ description: 'Homework assignment with questions: Composite Operator Renormaliza
 file: /courses/8-325-relativistic-quantum-field-theory-iii-spring-2007/460f13de23a5ae849d41bb1474b8699f_homework3.pdf
 file_size: 63229
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
